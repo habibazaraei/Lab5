@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane xmlns="http://javafx.com/javafx"
+          xmlns:fx="http://javafx.com/fxml"
+          fx:controller="com.example.labfive.HelloController"
+          hgap="10" vgap="10">
+    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+
+    <columnConstraints>
+        <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" minWidth="120.0"/>
+        <ColumnConstraints hgrow="ALWAYS" minWidth="220.0"/>
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints minHeight="30.0"/>
+        <RowConstraints minHeight="30.0"/>
+        <RowConstraints minHeight="30.0"/>
+        <RowConstraints minHeight="30.0"/>
+    </rowConstraints>
+
+    <children>
+        <Label text="Amount:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="amountTextField" promptText="e.g. 56.75"
+                   GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Tip %:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Slider fx:id="tipPercentageSlider" min="0" max="30" value="15"
+                showTickMarks="true" showTickLabels="true" majorTickUnit="5"
+                blockIncrement="1" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Label fx:id="tipPercentageLabel" text="15%" GridPane.rowIndex="1"
+               GridPane.columnIndex="1" GridPane.halignment="RIGHT"/>
+
+        <Label text="Tip:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Label fx:id="tipLabel"  text="0.00" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Total:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <Label fx:id="totalLabel" text="0.00" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </children>
+</GridPane>
+
+
